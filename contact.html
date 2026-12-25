@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact</title>
+    <!-- favicon -->
+    <link rel="shortcut icon" href="./assets/favicon.ico" type="image/x-icon" />
+    <!-- normalize -->
+    <link rel="stylesheet" href="./css/normalize.css" />
+    <!-- font-awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.14.0/css/all.min.css"
+    />
+    <!-- main css -->
+    <link rel="stylesheet" href="./css/main.css" />
+  </head>
+  <body>
+     <nav class="navbar">
+    <div class="nav-center">
+         <!-- header -->
+      <div class="nav-header">
+       <a href="index.html" class="nav-simplyfart">
+       <img src="./assets/simplyfart.svg" alt="simply fart">
+       </a>
+        <button type="button" class="btn nav-btn">
+          <i class="fas fa-align-justify"></i>
+        </button>
+      </div>
+      <div class="nav-links">
+        <a href="index.html" class="nav-link">home</a>
+        <a href="about.html" class="nav-link">about</a>
+        <a href="tags.html" class="nav-link">tags</a>
+        <a href="farts.html" class="nav-link">farts</a>
+        <div class="nav-link contact-link">
+          <a href="contact.html" class="btn">contact</a>
+        </div>
+      </div>
+    </div>
+   </nav>
+     <main class="page">
+       <section class="contact-container">
+  <article class="contact-info">
+    <h3>Want To Get In Touch?</h3>
+    <p>If you want to waste your time, please send me a message that I'll never look at!</p>
+    <p>Seriously though, why the freak would you even try to contact me on an obvious gag page?</p>
+    <p>Mr.C, do better.</p>
+  </article>
+  <article>
+    <form class="form contact-form">
+      <!-- single form row -->
+      <div class="form-row">
+        <label for="name" class="form-label">your name</label>
+        <input type="text" name="name" id="name" class="form-input" />
+      </div>
+      <!-- end of single form row -->
+      <!-- single form row -->
+      <div class="form-row">
+        <label for="email" class="form-label">your email</label>
+        <input type="text" name="email" id="email" class="form-input" />
+      </div>
+      <!-- end of single form row -->
+      <div class="form-row">
+        <label for="message" class="form-label">message</label>
+        <textarea name="message" id="message" class="form-textarea"></textarea>
+      </div>
+      <button type="submit" class="btn btn-block">submit</button>
+    </form>
+  </article>
+</section>
+       <section class="featured-farts">
+        <h5 class="featured-title">Look At this Gas!</h5>
+        <a href="single-farts.html" class="recipes">
+            <img src="./assets/Farts/genericfart.jpg" alt="genericfart"
+            class="img recipe-img"/>
+            <h5>Generic fart</h5>
+            <p>stink level : medium | Sound level : medium | poop chance : medium | Duration : medium</p>
+          </a>
+          <!-- end of single farts  -->
+           <!-- single farts  -->
+          <a href="single-farts.html" class="recipes">
+            <img src="./assets/Farts/wetfart.jpg" alt="wetfart"
+            class="img recipe-img"/>
+            <h5>Wet Fart</h5>
+            <p>stink level : low | Sound level : medium | Poop Chance : Xtreme!| Duration : medium</p>
+          </a>
+          <!-- end of single farts  -->
+           <!-- single farts  -->
+          <a href="single-farts.html" class="recipes">
+            <img src="./assets/Farts/hotfart.jpg" alt="hotfart"
+            class="img recipe-img"/>
+            <h5>Hot fart</h5>
+            <p>stink level : high | Sound level : high | Poop Chance : high | Duration : medium</p>
+          </a>
+     </main>
+ <!-- footer -->
+  <footer class="page-footer">
+    <p>&copy; <span id="date"></span>
+    <span class="footer-logo">
+SimplyFart</span>
+    Built by Ryker, fart enthusiast.
+    </p>
+  </footer>
+    <script src="./js/app.js"></script>
+  </body>
+</html>
